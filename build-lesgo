@@ -1,0 +1,5 @@
+#!/bin/sh
+cmake . -Bbld
+cmake --build bld
+cp bld/lesgo* .
+
